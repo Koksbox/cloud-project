@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя страница</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: #0a0a0a;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #ff2b2b;
+            font-size: 2.2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 3px solid #ff2b2b;
+            padding-bottom: 12px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 12px rgba(255, 43, 43, 0.5);
+        }
+
+        section {
+            background: #141414;
+            border: 1px solid #2a2a2a;
+            border-left: 4px solid #ff2b2b;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 20px rgba(255, 43, 43, 0.08);
+            transition: box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+            section:hover {
+                box-shadow: 0 4px 24px rgba(255, 43, 43, 0.25);
+                border-color: #ff2b2b;
+            }
+
+        h2 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            color: #ff2b2b;
+            font-size: 1.35em;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #c8c8c8;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #d4d4d4;
+        }
+
+            li::marker {
+                color: #ff2b2b;
+                font-weight: bold;
+            }
+
+        a {
+            color: #ff2b2b;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 1px dashed transparent;
+            transition: color 0.2s ease, border-color 0.2s ease;
+        }
+
+            a:hover {
+                color: #ff6b6b;
+                border-color: #ff6b6b;
+            }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h1>Валиев Эдгар Альбертович</h1>
+        <p>Добро пожаловать на мою страницу!</p>
+    </section>
+
+    <section>
+        <h2>Что умею:</h2>
+        <ul>
+            <li>Писать HTML, CSS и JavaScript, Python и различные фреймворки</li>
+            <li>Работать с Git и GitHub</li>
+            <li>Разворачивать сайты на GitHub Pages и не только :)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Мой GitHub</h2>
+        <p>
+            Ссылка на репозиторий:
+            <a href="https://github.com/Koksbox/cloud-project.git" target="_blank" rel="noopener">
+                github.com/Koksbox/cloud-project
+            </a>
+        </p>
+    </section>
+
+</body>
+</html>
